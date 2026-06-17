@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Belanja | MiniMarketku</title>
+    <meta
+      name="description"
+      content="Katalog contoh minimarket dengan tampilan modern dan responsif."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a href="/" class="brand">
+          <span class="brand-mark">M</span>
+          <span>
+            <strong>MiniMarketku</strong>
+            <small>Smart Daily Grocery</small>
+          </span>
+        </a>
+
+        <nav class="nav">
+          <a href="#pilihan">Pilihan Hari Ini</a>
+          <a href="#katalog">Katalog</a>
+          <a href="#detail">Detail Belanja</a>
+        </nav>
+
+        <div class="top-actions">
+          <a class="ghost-button link-button" href="/login">Masuk</a>
+          <a class="primary-button link-button" href="/">Kembali ke Beranda</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero hero-shop">
+          <div class="hero-copy">
+            <span class="eyebrow">Mulai belanja</span>
+            <h1>Katalog contoh minimarket yang lengkap dan mudah dipilih.</h1>
+            <p>
+              Halaman ini menampilkan contoh menu minimarket seperti pada marketplace
+              online: kategori jelas, produk detail, harga promo, stok, dan kartu
+              ringkasan belanja dalam tema biru-ungu yang sama.
+            </p>
+
+            <div class="chip-row" id="categoryChips"></div>
+          </div>
+
+          <div class="dashboard-card">
+            <div class="dashboard-header">
+              <div>
+                <p class="muted">Ringkasan katalog</p>
+                <h2>Belanja cepat untuk kebutuhan paling sering dicari</h2>
+              </div>
+              <span class="status-pill">Siap Pilih</span>
+            </div>
+
+            <div class="stack-list" id="catalogHighlights"></div>
+          </div>
+        </section>
+
+        <section class="section" id="pilihan">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Pilihan hari ini</span>
+              <h2>Produk yang paling sering masuk keranjang</h2>
+            </div>
+            <p>
+              Sampel produk minimarket ditampilkan seperti halaman katalog marketplace
+              agar mudah dibaca dan nyaman di layar apa pun.
+            </p>
+          </div>
+          <div class="product-grid" id="catalogProducts"></div>
+        </section>
+
+        <section class="section section-alt" id="detail">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Detail belanja</span>
+              <h2>Satu halaman yang merangkum pengalaman belanja minimarket</h2>
+            </div>
+            <p>
+              Cocok untuk dilanjutkan ke filter produk, halaman detail item, dan proses checkout.
+            </p>
+          </div>
+
+          <div class="detail-layout">
+            <article class="feature-card">
+              <h3>Yang didapat pelanggan</h3>
+              <ul class="detail-list">
+                <li>Informasi harga promo dan harga normal.</li>
+                <li>Label stok dan satuan pembelian.</li>
+                <li>Deskripsi singkat per produk untuk keputusan cepat.</li>
+                <li>Tombol aksi langsung untuk tambah ke keranjang.</li>
+              </ul>
+            </article>
+
+            <article class="feature-card">
+              <h3>Contoh kategori utama</h3>
+              <ul class="detail-list">
+                <li>Sembako dan makanan instan.</li>
+                <li>Minuman dan snack favorit.</li>
+                <li>Rumah tangga dan protein segar.</li>
+                <li>Makanan beku untuk stok mingguan.</li>
+              </ul>
+            </article>
+
+            <article class="feature-card">
+              <h3>Pengembangan berikutnya</h3>
+              <ul class="detail-list">
+                <li>Filter produk berdasarkan kategori.</li>
+                <li>Keranjang dan wishlist real-time.</li>
+                <li>Login tersambung ke MySQL.</li>
+                <li>Checkout, alamat, dan status pesanan.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/auth.js"></script>
+    <script src="/shop.js"></script>
+  </body>
+</html>

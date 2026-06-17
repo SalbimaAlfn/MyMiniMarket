@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniMarketku | Belanja Harian Cepat</title>
+    <meta
+      name="description"
+      content="Aplikasi minimarket modern dengan pengalaman belanja seperti marketplace online."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a href="/" class="brand">
+          <span class="brand-mark">M</span>
+          <span>
+            <strong>MiniMarketku</strong>
+            <small>Smart Daily Grocery</small>
+          </span>
+        </a>
+
+        <nav class="nav">
+          <a href="#kategori">Kategori</a>
+          <a href="#produk">Produk</a>
+          <a href="#promo">Promo</a>
+          <a href="#ulasan">Ulasan</a>
+        </nav>
+
+        <div class="top-actions">
+          <div class="welcome-banner hidden" id="welcomeBanner"></div>
+          <a class="ghost-button link-button" href="/login" id="loginLink">Masuk</a>
+          <button class="ghost-button hidden" type="button" id="logoutButton">Keluar</button>
+          <a class="primary-button link-button" href="/shop">Mulai Belanja</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">Marketplace minimarket yang cepat dan elegan</span>
+            <h1>Belanja kebutuhan harian serasa pakai marketplace modern.</h1>
+            <p>
+              Cari produk minimarket, nikmati promo, checkout kilat, dan atur
+              pengiriman dengan pengalaman yang rapi, minimalis, dan nyaman di
+              desktop maupun mobile.
+            </p>
+
+            <div class="search-card">
+              <input
+                type="text"
+                placeholder="Cari beras, kopi, snack, sabun, dan lainnya..."
+              />
+              <button class="primary-button" type="button">Cari Sekarang</button>
+            </div>
+
+            <div class="quick-tags">
+              <span>Gratis ongkir</span>
+              <span>Express 15 menit</span>
+              <span>Promo harian</span>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="floating-card highlight-card">
+              <p>Order tercepat hari ini</p>
+              <strong>15 menit</strong>
+              <span>untuk area inti kota</span>
+            </div>
+
+            <div class="dashboard-card">
+              <div class="dashboard-header">
+                <div>
+                  <p class="muted">Ringkasan belanja</p>
+                  <h2>Semua kebutuhan dalam satu dashboard</h2>
+                </div>
+                <span class="status-pill">Live</span>
+              </div>
+
+              <div class="stat-grid" id="stats"></div>
+
+              <div class="mini-cart">
+                <div>
+                  <p class="muted">Keranjang aktif</p>
+                  <strong>6 item siap checkout</strong>
+                </div>
+                <button class="ghost-button" type="button">Lihat Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="kategori">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Kategori unggulan</span>
+              <h2>Belanja lebih cepat dengan kategori yang jelas</h2>
+            </div>
+            <p>
+              Disusun seperti marketplace online agar pelanggan mudah menemukan
+              produk yang dicari hanya dalam beberapa ketukan.
+            </p>
+          </div>
+          <div class="category-grid" id="categories"></div>
+        </section>
+
+        <section class="section section-alt" id="produk">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Produk favorit</span>
+              <h2>Rekomendasi belanja populer minggu ini</h2>
+            </div>
+            <p>
+              Produk dengan tampilan visual kuat, badge promo, rating, dan harga
+              coret untuk menciptakan nuansa marketplace yang familiar.
+            </p>
+          </div>
+          <div class="product-grid" id="products"></div>
+        </section>
+
+        <section class="section promo-layout" id="promo">
+          <div class="promo-banner">
+            <span class="eyebrow">Program promo</span>
+            <h2>Lebih hemat, lebih cepat, lebih mudah repeat order.</h2>
+            <p>
+              Desain antarmuka difokuskan untuk mendukung konversi: promo jelas,
+              CTA kuat, dan informasi pengiriman yang mudah dipahami.
+            </p>
+            <button class="primary-button" type="button">Lihat Semua Promo</button>
+          </div>
+          <div class="promo-list" id="promos"></div>
+        </section>
+
+        <section class="section features">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Fitur inti</span>
+              <h2>Apa saja yang biasanya ada di marketplace modern</h2>
+            </div>
+            <p>
+              Pondasi UI ini siap dikembangkan ke login, checkout, wishlist,
+              tracking order, dan integrasi database produk.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Pencarian instan</h3>
+              <p>Search bar besar dengan fokus pada penemuan produk harian paling sering dibeli.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Promo & voucher</h3>
+              <p>Area khusus promosi dengan penempatan visual yang kuat namun tetap bersih.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Keranjang cepat</h3>
+              <p>Alur checkout disiapkan ringkas agar cocok untuk kebutuhan mendadak sehari-hari.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Responsive penuh</h3>
+              <p>Tata letak tetap nyaman dari layar desktop lebar sampai smartphone kecil.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section-alt" id="ulasan">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Ulasan pengguna</span>
+              <h2>Kesan pelanggan terhadap pengalaman belanja</h2>
+            </div>
+            <p>
+              Area ulasan membantu membangun trust seperti pada e-commerce umum.
+            </p>
+          </div>
+          <div class="testimonial-grid" id="testimonials"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <strong>MiniMarketku</strong>
+          <p>Belanja minimarket modern dengan pengalaman marketplace online.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#kategori">Kategori</a>
+          <a href="#produk">Produk</a>
+          <a href="#promo">Promo</a>
+          <a href="/health">Health API</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/auth.js"></script>
+    <script src="/script.js"></script>
+  </body>
+</html>
