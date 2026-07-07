@@ -62,8 +62,16 @@ function renderCatalogProducts(items) {
 }
 
 async function bootstrapShop() {
-  const response = await fetch("/api/store");
-  const data = await response.json();
+  if (!window.minimarketAuth?.requireLogin()) {
+    return;
+  }
+
+  const token = window.minimarketAuth?.getAuthToken();
+  const response = await fetch(token ? "/api/data" : "/api/store", {
+    headers: window.minimarketAuth?.getAuthHeader() || {},
+  });
+  const payload = await response.json();
+  const data = payload.store || payload;
 
   renderCategoryChips(data.categories);
   renderCatalogHighlights(data.catalogHighlights);

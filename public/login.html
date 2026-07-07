@@ -6,7 +6,7 @@
     <title>Masuk | MiniMarketku</title>
     <meta
       name="description"
-      content="Halaman login MiniMarketku dengan username dan email atau nomor telepon."
+      content="Halaman login MiniMarketku dengan username dan password."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,8 +38,8 @@
           <span class="eyebrow">Menu masuk</span>
           <h1>Masuk untuk pengalaman belanja yang lebih personal.</h1>
           <p>
-            Isi dua kotak berikut: username dan email atau nomor telepon. Setelah berhasil
-            masuk, beranda akan menyambut pengguna dengan nama yang diinput.
+            Isi username dan password. Setelah berhasil masuk, aplikasi akan menyimpan
+            bearer token untuk membuka halaman dan API yang membutuhkan login.
           </p>
           <div class="stack-list">
             <article class="promo-item">
@@ -75,12 +75,12 @@
             </label>
 
             <label class="form-group">
-              <span>Email atau nomor telepon</span>
+              <span>Password</span>
               <input
-                id="credential"
-                name="credential"
-                type="text"
-                placeholder="contoh@email.com / 08123456789"
+                id="password"
+                name="password"
+                type="password"
+                placeholder="Masukkan password"
                 required
               />
             </label>

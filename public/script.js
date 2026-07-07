@@ -109,20 +109,28 @@ function setupGreeting() {
   const welcomeBanner = document.getElementById("welcomeBanner");
   const loginLink = document.getElementById("loginLink");
   const logoutButton = document.getElementById("logoutButton");
+  const adminLink = document.getElementById("adminLink");
 
   if (!welcomeBanner || !loginLink || !logoutButton) {
     return;
   }
 
   if (user?.username) {
-    welcomeBanner.textContent = `Halo! ${user.username}, selamat berbelanja`;
+    welcomeBanner.textContent = `Halo! ${user.username} (${user.role}), selamat berbelanja`;
     welcomeBanner.classList.remove("hidden");
     logoutButton.classList.remove("hidden");
     loginLink.classList.add("hidden");
+
+    if (user.role === "admin") {
+      adminLink?.classList.remove("hidden");
+    } else {
+      adminLink?.classList.add("hidden");
+    }
   } else {
     welcomeBanner.classList.add("hidden");
     logoutButton.classList.add("hidden");
     loginLink.classList.remove("hidden");
+    adminLink?.classList.add("hidden");
   }
 
   logoutButton.addEventListener("click", () => {
@@ -132,10 +140,18 @@ function setupGreeting() {
 }
 
 async function bootstrapStore() {
+  if (!window.minimarketAuth?.requireLogin()) {
+    return;
+  }
+
   setupGreeting();
 
-  const response = await fetch("/api/store");
-  const data = await response.json();
+  const token = window.minimarketAuth?.getAuthToken();
+  const response = await fetch(token ? "/api/data" : "/api/store", {
+    headers: window.minimarketAuth?.getAuthHeader() || {},
+  });
+  const payload = await response.json();
+  const data = payload.store || payload;
 
   renderStats(data.stats);
   renderCategories(data.categories);
