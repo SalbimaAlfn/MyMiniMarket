@@ -33,6 +33,13 @@ const demoUsers = [
     name: "Pelanggan MiniMarketku",
     role: "user",
   },
+  {
+    id: 3,
+    username: "kevin",
+    password: "kevinmuhammad",
+    name: "Pelanggan MiniMarketku",
+    role: "user",
+  },
 ];
 
 function getStorePayload() {
